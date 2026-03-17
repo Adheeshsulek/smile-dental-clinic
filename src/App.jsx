@@ -239,7 +239,7 @@ export default function App() {
               {/* RESTORED: Fully functional Web3Forms integration */}
               <form action="https://api.web3forms.com/submit" method="POST" className="space-y-4">
                 {/* REMINDER: Paste your access key in the value below */}
-                <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+                <input type="hidden" name="access_key" value="6df4b4f5-9fde-4118-b05d-ca026d0974d2" />
                 <input type="hidden" name="subject" value="New Appointment Request - Smile Dental" />
                 <input type="hidden" name="from_name" value="Smile Dental Website" />
                 <input type="checkbox" name="botcheck" className="hidden" style={{ display: 'none' }} />
